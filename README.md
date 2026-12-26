@@ -1,11 +1,32 @@
-<h1 align="center">Hi 👋, I'm Ahmad Muflih</h1>
-<h3 align="center">I enjoy everything related to technology, I like adventures, I enjoy challenges, and I appreciate receiving criticism or feedback from others because without criticism from others, we would not be able to grow and develop.</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muflih95/muflih95/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/muflih95/muflih95/main/assets/banner-light.svg" width="100%" alt="Ahmad Muflih, web and mobile developer, founder of Reka Kode Digital">
+</picture>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muflih95" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muflih95" height="30" width="40" /></a>
-<a href="https://instagram.com/muflih0195" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="muflih0195" height="30" width="40" /></a>
-</p>
+I build web and mobile systems for schools, businesses and public agencies in Indonesia, mostly with Laravel and Flutter. I have worked as a programmer for about six years, and I run [Reka Kode Digital](https://rekakodedigital.id) from Makassar.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+### Products
+
+| | |
+|:--|:--|
+| **[Presendika](https://rekakodedigital.id/portofolio/presendika)** | School attendance on web and mobile. Records attendance in real time and notifies parents.<br><sub>Laravel · Flutter · MySQL · Firebase Cloud Messaging</sub> |
+| **[Wrenstamp](https://rekakodedigital.id/portofolio/wrenstamp-aplikasi-invoice-android-offline-untuk-pasar-global)** | Android invoicing app that works offline and needs no account. Creates PDF invoices, quotes and receipts in six languages.<br><sub>Flutter · Riverpod · Drift (SQLite)</sub> |
+
+### Selected client work
+
+- **[SPMB Kabupaten Maros](https://rekakodedigital.id/portofolio/spmb-kabupaten-maros-sistem-penerimaan-murid-baru-online)**: online admissions for public primary and junior high schools across the regency, with automatic quotas
+- **[SS Parfum](https://rekakodedigital.id/portofolio/ss-parfum-aplikasi-penjualan-web-kasir-offline)**: web sales system for a perfume distributor, with a cashier that keeps selling when the internet drops
+- **[Five Corner](https://rekakodedigital.id/portofolio/aplikasi-siswa-five-corner-institute)**: Android exam-practice app and its REST API
+
+Most of my code lives in private client repositories, so these links go to case studies. [See all projects](https://rekakodedigital.id/portofolio).
+
+### Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muflih95/muflih95/main/assets/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/muflih95/muflih95/main/assets/stack-light.svg" width="100%" alt="Backend: PHP, Laravel, Livewire, CodeIgniter, MySQL. Mobile: Flutter, Dart, Riverpod, SQLite, Firebase. Frontend: JavaScript, Alpine.js, Tailwind CSS, HTML, CSS.">
+</picture>
+
+### Contact
+
+[Website](https://rekakodedigital.id) · [LinkedIn](https://www.linkedin.com/in/muflih95) · [Email](mailto:rekakodedigital@gmail.com)
