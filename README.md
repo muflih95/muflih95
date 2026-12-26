@@ -7,7 +7,7 @@ I build web and mobile systems for schools, businesses and public agencies in In
 
 ### Products
 
-| | |
+| Product | What it does |
 |:--|:--|
 | **[Presendika](https://rekakodedigital.id/portofolio/presendika)** | School attendance on web and mobile. Records attendance in real time and notifies parents.<br><sub>Laravel · Flutter · MySQL · Firebase Cloud Messaging</sub> |
 | **[Wrenstamp](https://rekakodedigital.id/portofolio/wrenstamp-aplikasi-invoice-android-offline-untuk-pasar-global)** | Android invoicing app that works offline and needs no account. Creates PDF invoices, quotes and receipts in six languages.<br><sub>Flutter · Riverpod · Drift (SQLite)</sub> |
